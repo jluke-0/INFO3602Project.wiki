@@ -1,12 +1,14 @@
 # Welcome to Visions Studios Wiki Page!
 
 ## Group Members:
-* 816006490- Jean-Luke Chankoo
-* 816021684 - Shalana Seuraj
-* 816009767- Gersha France
+* 816006490- Jean-Luke Chankoo -Web Development
+* 816021684 - Shalana Seuraj -Web Development
+* 816009767- Gersha France -Web Development
 
 ## About Us:
-Visions Studios was a group formed to create/demo a store front website of a movie theatre. 
+Visions Studios was a group formed to create/demo a store front website of a movie theatre. This website's goal is to provide information on movies currently being played at the cinema. The key design of this project, is to create a minimalistic, sleek and responsive site where a user will not be overloaded with information when searching for a movie or purchasing a ticket.
+
+This website is mainly for movie lovers or anyone that wants information on a recent or upcoming movie.
 
 ## Features:
 * Custom Post Types and Relationships
