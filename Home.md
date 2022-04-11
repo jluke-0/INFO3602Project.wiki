@@ -24,9 +24,9 @@ This website is mainly for movie lovers or anyone that wants information on a re
 
 * Three User Roles
 
-> Admin: Has access to all webpages and site dashboard. Can create and edit roles. Can add plugins etc.
+> Admin: Has access to all webpages and site dashboard. Can create and edit roles. Can add plugins etc. Account credentials contained in Activity 2 google drive link (to avoid outside tampering).
 
->Manager: Can access webpages and limited access to the dashboard to add new movies (products) to the website. Cannot add new members. A dummy account is currently stored as username: Manager1
+>Manager: Can access webpages and limited access to the dashboard to add new movies (products) to the website. Cannot add new members. A dummy account is currently stored as username: Manager1. Password is contained in Activity 2 google drive link (to avoid outside tampering). 
 
 >Customer: Can access store front pages. They can add to their cart and rate/write reviews. A dummy account is currently stored as username: Customer password: jimmy531!J#.
 
