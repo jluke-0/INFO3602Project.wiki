@@ -40,7 +40,7 @@ This website is mainly for movie lovers or anyone that wants information on a re
 * Live search (site-wide)
 > Live search allows for any content related to the user input to be displayed. If no results are found a page with an error message is displayed.
 
-*Queries
+* Queries
 >Queries can be made using the search bar to get the information necessary on the movie, also the default sorting can also do a simple rearranging query are the results in a specified way.  
 
 * User generated content
