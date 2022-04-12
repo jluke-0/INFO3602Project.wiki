@@ -52,6 +52,7 @@ http://visions-studios.infinityfreeapp.com/
 
 ### Theme:
 * Astra
+> Rationale: Astra is widely used with 1 million+ installations and was chosen due to it's compatibility with many plugins.
 
 ### Plugins:
 * Advanced Custom Fields
