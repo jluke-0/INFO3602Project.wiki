@@ -10,7 +10,6 @@ Visions Studios was a group formed to create/demo a store front website of a mov
 
 This website is mainly for movie lovers or anyone that wants information on a recent or upcoming movie.
 
-Queries can be made using the search bar to get the information necessary on the movie, also the default sorting can also do a simple rearranging query are the results in a specified way.  
 
 ## Features:
 * Custom Post Types and Relationships
@@ -40,6 +39,9 @@ Queries can be made using the search bar to get the information necessary on the
 
 * Live search (site-wide)
 > Live search allows for any content related to the user input to be displayed. If no results are found a page with an error message is displayed.
+
+*Queries
+>Queries can be made using the search bar to get the information necessary on the movie, also the default sorting can also do a simple rearranging query are the results in a specified way.  
 
 * User generated content
 > This was done with allowing a user to do reviews and ratings of a movie.
