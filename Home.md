@@ -41,7 +41,7 @@ This website is mainly for movie lovers or anyone that wants information on a re
 > Live search allows for any content related to the user input to be displayed. If no results are found a page with an error message is displayed.
 
 * Queries
->Queries can be made using the search bar to get the information necessary on the movie, also the default sorting can also do a simple rearranging query are the results in a specified way.  
+>Queries can be made using the search bar to get the information necessary on the movie, also the movies query can be sorted by default, popularity, average rating, latest, price: low to high and price: high to low.  
 
 * User generated content
 > This was done with allowing a user to do reviews and ratings of a movie.
