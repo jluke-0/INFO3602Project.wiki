@@ -10,6 +10,8 @@ Visions Studios was a group formed to create/demo a store front website of a mov
 
 This website is mainly for movie lovers or anyone that wants information on a recent or upcoming movie.
 
+Queries can be made using the search bar to get the information necessary on the movie, also the default sorting can also do a simple rearranging query are the results in a specified way.  
+
 ## Features:
 * Custom Post Types and Relationships
 
