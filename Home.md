@@ -28,7 +28,7 @@ This website is mainly for movie lovers or anyone that wants information on a re
 
 >Manager: Can access webpages and limited access to the dashboard to add new movies (products) to the website. Cannot add new members. A dummy account is currently stored as username: Manager1. Password is contained in Activity 2 google drive link (to avoid outside tampering). 
 
->Customer: Can access store front pages. They can add to their cart and rate/write reviews. A dummy account is currently stored as username: Customer password: jimmy531!J#.
+>Customer: Can access store front pages. They can add to their cart and rate/write reviews. A dummy account is currently stored as username: Customer and password: jimmy531!J#.
 
 * Pages containing child pages, dynamic menus and breadcrumbs
 
